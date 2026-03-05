@@ -13,16 +13,16 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@actions/core": "^1.2.6",
-    "@actions/github": "^4.0.0",
-    "js-yaml": "^3.14.0",
+    "@actions/core": "^1.9.1",
+    "@actions/github": "^9.0.0",
+    "js-yaml": "^3.14.2",
     "lightstep-js-sdk": "git://github.com/lightstep/lightstep-js-sdk.git",
     "lodash.template": "^4.5.0",
-    "node-fetch": "^2.6.1"
+    "node-fetch": "^2.7.0"
   },
   "devDependencies": {
     "@zeit/ncc": "^0.22.3",
     "eslint": "^7.12.1",
-    "jest": "^26.6.1"
+    "jest": "^30.2.0"
   }
 }
